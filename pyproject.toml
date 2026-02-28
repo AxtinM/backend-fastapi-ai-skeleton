@@ -1,0 +1,19 @@
+[project]
+name = "marketing-cortex-server"
+version = "0.1.0"
+description = "FastAPI backend skeleton for Marketing Cortex"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "alembic>=1.18.4",
+    "asyncpg>=0.31.0",
+    "fastapi>=0.134.0",
+    "langchain>=1.2.10",
+    "pydantic-settings>=2.13.1",
+    "redis>=7.2.1",
+    "sqlalchemy>=2.0.47",
+    "uvicorn>=0.41.0",
+]
+
+[project.scripts]
+start = "main:main"
